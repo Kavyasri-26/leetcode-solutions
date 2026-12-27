@@ -1,0 +1,10 @@
+class Solution:
+    def moveZeroes(self, nums):
+        k = 0
+        for n in nums:
+            if n != 0:
+                nums[k] = n
+                k += 1
+        for i in range(k, len(nums)):
+            nums[i] = 0
+        
